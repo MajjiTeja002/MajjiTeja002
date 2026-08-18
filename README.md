@@ -20,6 +20,10 @@
 
 ---
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 ### 🚀 About Me
 
 - 💼 **Golang Backend Developer** at **Wipro Limited**, Hyderabad, India *(Apr 2025 – Present)*
@@ -30,6 +34,15 @@
 - 🎓 B.Tech in Computer Science Engineering — Avanthi's St. Theressa Institute of Engineering and Technology, Vizianagaram *(Dec 2021 – Nov 2024)*
 - 💬 Ask me about **Go, Concurrency, REST APIs, PostgreSQL, Microservices, RBAC**
 - 📫 Reach me: **majjiteja22@gmail.com** · 📍 Rayagada, India
+
+</td>
+<td width="38%" align="center" valign="top">
+
+<img src="https://raw.githubusercontent.com/MajjiTeja002/MajjiTeja002/main/assets/side-panel.svg" width="100%" alt="go developer illustration" />
+
+</td>
+</tr>
+</table>
 
 ---
 
